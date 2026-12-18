@@ -7,12 +7,13 @@ type: landing
 sections:
   - block: hero
     content:
-      title: |
+      title: |病毒组和分子诊断实验室
         Wowchemy
         Research Group
       image:
         filename: welcome.jpg
-      text: |
+      text: |我们致力于利用人工智能与实验生物学手段，解析病毒组多样性及其功能，
+        并探索合成病毒载体的理性设计。**研究方向**包括：
         <br>
         
         The **Wowchemy Research Group** has been a center of excellence for Artificial Intelligence research, teaching, and practice since its founding in 2016.
